@@ -93,3 +93,9 @@ $ bower install http://example.com/script.js
 Reference : 
 * bower.io
 * http://bower.io/search/
+* Introduction to Bower @ https://www.youtube.com/watch?v=HHNf512zM-M
+* Work Smart with Bower @ https://www.youtube.com/watch?v=65Jpd_PQoq0
+
+https://youtu.be/65Jpd_PQoq0
+
+
