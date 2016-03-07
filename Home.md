@@ -23,6 +23,14 @@ Checking bower version
 
 `bower --version`
 
+Bower gives error if you are behind proxy 
+
+```
+
+C:\Nirmal\Trials\GitHubs\HelloBower>bower search angular
+bower ENOTFOUND     Request to https://bower.herokuapp.com/packages/search/angul
+ar failed: getaddrinfo ENOTFOUND bower.herokuapp.com bower.herokuapp.com:443
+```
 Bower gives error in behind proxy
 
 `bower search jquery`
@@ -49,6 +57,24 @@ Install packages with bower install. Bower installs packages to bower_components
 
 `$ bower install <package>`
 
+
+Bower gives error about git
+
+```
+C:\Nirmal\Trials\GitHubs\HelloBower>bower install angular
+bower ENOGIT        git is not installed or not in the PATH
+```
+
+We may have to use bower from git bash.
+Install Bower using Git Bash and run bower install jQuery from Git Bash.
+
+Reference : http://stackoverflow.com/questions/20069297/bower-git-not-in-the-path-error
+
+
+Bower help
+
+`bower --help`
+
 ```
 
 # installs the project dependencies listed in bower.json
@@ -62,3 +88,8 @@ $ bower install git://github.com/user/package.git
 # URL
 $ bower install http://example.com/script.js
 ```
+
+
+Reference : 
+* bower.io
+* http://bower.io/search/
