@@ -96,6 +96,5 @@ Reference :
 * Introduction to Bower @ https://www.youtube.com/watch?v=HHNf512zM-M
 * Work Smart with Bower @ https://www.youtube.com/watch?v=65Jpd_PQoq0
 
-https://youtu.be/65Jpd_PQoq0
 
 
