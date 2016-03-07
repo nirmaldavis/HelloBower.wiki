@@ -3,6 +3,8 @@ Welcome to the HelloBower wiki!
 ### Bower
 A package manager for the web
 
+Reference : http://bower.io/
+
 ##### Web sites are made of lots of things — frameworks, libraries, assets, and utilities. Bower manages all these things for you.
 
 Keeping track of all these packages and making sure they are up to date (or set to the specific versions you need) is tricky. Bower to the rescue!
@@ -13,25 +15,50 @@ To get started, Bower works by fetching and installing packages from all over, t
 
 Bower is optimized for the front-end. If multiple packages depend on a package - jQuery for example - Bower will download jQuery just once. This is known as a flat dependency graph and it helps reduce page load.
 
-**Install Bower with npm**
+**Install Bower with npm into global so that bower can be used from anywhere**
 
 `$ npm install -g bower`
+
+Checking bower version
+
+`bower --version`
+
+Bower gives error in behind proxy
+
+`bower search jquery`
+
+bower ENOTFOUND Request to https://bower.herokuapp.com/packages/search/jquery failed
+
+**Setting proxy with bower**
+
+Add a .bowerrc file
+
+```
+{
+  "directory": "library",
+  "registry": "http://bower.herokuapp.com",
+  "proxy":"http://<USERNAME>:<PASSWORD>@<PROXY_IP>:<PROXY_PORT>/",
+  "https-proxy":"http://<USERNAME>:<PASSWORD>@<PROXY_IP>:<PROXY_PORT>/"
+}
+```
+
+
+Refer : http://stackoverflow.com/questions/21750804/bower-calls-blocked-by-corporate-proxy
 
 Install packages with bower install. Bower installs packages to bower_components/.
 
 `$ bower install <package>`
 
-`# installs the project dependencies listed in bower.json`
-`$ bower install`
+```
 
-`# registered package`
-`$ bower install jquery`
-
-`# GitHub shorthand`
-`$ bower install desandro/masonry`
-
-`# Git endpoint`
-`$ bower install git://github.com/user/package.git`
-
-`# URL`
-`$ bower install http://example.com/script.js`
+# installs the project dependencies listed in bower.json
+$ bower install
+# registered package
+$ bower install jquery
+# GitHub shorthand
+$ bower install desandro/masonry
+# Git endpoint
+$ bower install git://github.com/user/package.git
+# URL
+$ bower install http://example.com/script.js
+```
